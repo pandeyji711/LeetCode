@@ -54,7 +54,7 @@ public:
                          ans++;
                        }
               }
-              cout<<v[i]<<" ";
+            //   cout<<v[i]<<" ";
             //   cout<<ans<<" "<<i<<endl;
         }
         return ans;
